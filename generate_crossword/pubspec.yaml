@@ -1,0 +1,57 @@
+name: generate_crossword
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  built_collection: ^5.1.1
+  built_value: ^8.10.1
+  characters: ^1.4.0
+  flutter_riverpod: ^2.6.1
+  intl: ^0.20.2
+  riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  two_dimensional_scrollables: ^0.3.7
+  flame_audio: ^2.10.0
+  vibration: ^3.1.4
+  animations: ^2.0.11
+  flutter_animate: ^4.5.0 
+  supabase_flutter: ^2.10.3
+  connectivity_plus: ^6.0.1 # Ya incluida por ti
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.5.4
+  built_value_generator: ^8.10.1
+  custom_lint: ^0.7.6
+  riverpod_generator: ^2.6.5
+  riverpod_lint: ^2.6.5
+  # 🚀 Agregamos la herramienta de iconos aquí
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/words.txt
+    - assets/audio/error.mp3
+    - assets/audio/success.mp3
+    - assets/audio/victory.mp3
+    - assets/audio/gameover.mp3
+
+# 🛠️ Configuración para generar el nuevo icono de la aplicación
+flutter_launcher_icons:
+  android: true
+  ios: true
+  # ¡IMPORTANTE! Asegúrate de que esta imagen exista en la carpeta assets/
+  image_path: "assets/app_icon.png" 
+  # Si quieres un icono adaptable (Android 8+), descomenta estas líneas y proporciona las imágenes/colores
+  # android_generate_adaptive_icon: true
+  # adaptive_icon_background: "#FFFFFF" 
+  # adaptive_icon_foreground: "assets/icon_foreground.png"
